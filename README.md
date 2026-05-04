@@ -64,7 +64,7 @@ Run tests with `npm run test`  or `npm run test:browser` using webpack
 ### Missing
 
 - 1024 bits parameter set implementation
-- made to be used in node, it has browser supported but not tested
+- made to be used in node, it has browser and webworker support but not tested
 - typescript support
 - using assembly arithmetic code instead of C
 - uses a hardcopy copy of the codebase to build, might be updated,  
