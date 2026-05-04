@@ -7,7 +7,7 @@ See https://csidh.isogeny.org/ for details
 
 ### About
 
-WebAssembly port via Emscripten, for using the key exchange mechanism the key exchange mechanism 
+WebAssembly port via Emscripten, for using the key exchange mechanism
 
 The c source is present in `src`, dated from 2021/06/27.
 
