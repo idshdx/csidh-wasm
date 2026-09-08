@@ -1,13 +1,13 @@
 # CSIDH-wasm.js
 
-## A WebAssembly set of cryptographic primitives for CSIDH
+## A WebAssembly set of cryptographic primitives for CSIDH (key exchange mechanism)
 
 See https://csidh.isogeny.org/ for details
 
 
 ### About
 
-WebAssembly port via Emscripten, for using the key exchange mechanism
+WebAssembly port via Emscripten
 
 The c source is present in `src`, dated from 2021/06/27.
 
