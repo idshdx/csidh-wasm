@@ -67,6 +67,6 @@ Run tests with `npm run test`  or `npm run test:browser` using webpack
 - made to be used in node, it has browser and webworker support but not tested
 - typescript support
 - using assembly arithmetic code instead of C
-- uses a hardcopy copy of the codebase to build, might be updated,  
+- uses a hardcopy copy of the codebase to build, might be outdated
 - no provided proof like a checksome to prove the authenticity of the source files, if you wanna be sure you can  download and replace the target build files, available at the author`s site at https://csidh.isogeny.org/
 
