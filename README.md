@@ -19,7 +19,7 @@ Experimental, use it accordingly.
 
 Opinions are most welcomed.
 
-### Missing
+### Usage
 
 ```
 import CSIDH from "csidh-wasm"; // or from "./dist/node/index.js";
